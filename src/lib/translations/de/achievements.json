@@ -95,6 +95,10 @@
         "name": "Auch du, Brutus?",
         "description": "Finde ALLE Provinzen Italiens, ohne einen Fehler zu machen."
     },
+    "all-irish-counties": {
+      "name": "Tiocfaidh ár lá!",
+      "description": "Finden Sie ALLE Grafschaften Irlands, ohne einen Fehler zu machen."
+    },
     "all-canadian-provinces": {
         "name": "Ahornsirup, eh",
         "description": "Finde ALLE Provinzen Kanadas, ohne einen Fehler zu machen."

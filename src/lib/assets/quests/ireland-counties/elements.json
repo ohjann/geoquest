@@ -1,0 +1,194 @@
+{
+	"Antrim": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Armagh": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Carlow": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Cavan": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Clare": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Cork": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Derry": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Donegal": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Down": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Dublin": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Fermanagh": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Galway": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Kerry": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Kildare": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Kilkenny": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Laois": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Leitrim": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Limerick": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Longford": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Louth": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Mayo": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Meath": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Monaghan": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Offaly": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Roscommon": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Sligo": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Tipperary": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Tyrone": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Waterford": {
+		"color": 0,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Westmeath": {
+		"color": 1,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Wexford": {
+		"color": 2,
+		"tags": [
+			"Ireland"
+		]
+	},
+	"Wicklow": {
+		"color": 3,
+		"tags": [
+			"Ireland"
+		]
+	}
+}

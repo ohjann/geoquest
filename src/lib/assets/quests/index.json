@@ -76,6 +76,14 @@
     "mapSource": "https://github.com/openpolis/geojson-italy/blob/master/topojson/limits_IT_provinces.topo.json"
   },
   {
+    "id": "ireland-counties",
+    "name": "Counties of Ireland",
+    "objectsKey": "counties",
+    "tags": [ "Ireland" ],
+    "defaultTags": [ "Ireland" ],
+    "mapSource": "https://gist.githubusercontent.com/carsonfarmer/9791524/raw/b27ca0d78d46a84664fe7ef709eed4f7621f7a25/irish-counties-segmentized.topojson"
+  },
+  {
     "id": "germany-states",
     "name": "States of Germany",
     "objectsKey": "states",
