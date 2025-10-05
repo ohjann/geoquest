@@ -95,6 +95,10 @@
         "name": "Et tu, Brute?",
         "description": "Find ALL provinces of Italy without making a mistake."
     },
+    "all-irish-counties": {
+      "name": "Tiocfaidh ár lá!",
+      "description": "Find ALL counties of Ireland without making a mistake."
+    },
     "all-canadian-provinces": {
         "name": "Maple syrup eh",
         "description": "Find ALL provinces of Canada without making a mistake."

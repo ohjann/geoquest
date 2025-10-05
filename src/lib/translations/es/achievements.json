@@ -95,6 +95,10 @@
         "name": "¿También tú, Bruto?",
         "description": "Encuentra TODAS las provincias de Italia sin cometer un error."
     },
+    "all-irish-counties": {
+      "name": "Tiocfaidh ár lá!",
+      "description": "Encuentra TODOS los condados de Irlanda sin cometer ningún error."
+    },
     "all-canadian-provinces": {
         "name": "Jarabe de arce, ¿eh?",
         "description": "Encuentra TODAS las provincias de Canadá sin cometer un error."

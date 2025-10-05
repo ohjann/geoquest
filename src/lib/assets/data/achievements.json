@@ -148,6 +148,13 @@
       }
     },
     {
+        "slug": "all-irish-counties",
+        "quest": "ireland-counties",
+        "extra": {
+            "tags": [ "Ireland" ]
+        }
+    },
+    {
       "slug": "all-canadian-provinces",
       "quest": "canada-provinces",
       "extra": {
